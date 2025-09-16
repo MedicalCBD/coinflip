@@ -7,9 +7,7 @@ import "./App.css";
 function App() {
   return (
     <AbstractWalletProvider chain={abstract}>
-      <div className="App">
-        <WalletConnect />
-      </div>
+      <WalletConnect />
     </AbstractWalletProvider>
   );
 }
