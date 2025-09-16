@@ -6,4 +6,4 @@
     staticPublishPath: ./build
     envVars:
       - key: NODE_VERSION
-        value: 18
+        value: 18.17.0
